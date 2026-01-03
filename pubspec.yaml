@@ -1,0 +1,52 @@
+name: web3drive
+description: "A new Flutter project."
+
+publish_to:
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  share_plus: ^10.1.4
+  provider: ^6.1.2
+  file_picker: ^9.0.2
+  qr_flutter: ^4.1.0
+  http: ^1.3.0
+  web3dart: ^2.7.3
+  reown_walletkit: ^1.1.3
+  dio: ^5.8.0+1
+  local_auth: ^2.3.0
+  path_provider: ^2.1.5
+  flutter_dotenv: ^5.2.1
+  shared_preferences: ^2.5.2
+  google_fonts: ^6.3.2
+  animate_do: ^4.2.0
+  reown_appkit: ^1.2.0    # For the connection logic (hidden)
+  url_launcher: ^6.3.0    # To open MetaMask/Trust directly
+  glassmorphism: ^3.0.0   # For the frosted glass effect
+  uuid: ^4.2.2
+  image_picker: ^1.0.4  # New for profile pic
+  animated_text_kit: ^4.2.2 # New for splash text
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/opening_image.png
